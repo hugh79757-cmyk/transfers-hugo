@@ -1,0 +1,16 @@
+# Transfers Guide SEO/GEO information
+# Site: https://transfers.techpawz.com/
+
+## Site topic
+Compare airport and city transfers, prices, and booking options. Your English-language guide to comfortable, reliable rides.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /categories/ : Browse by category
+- /tags/ : Browse by tag
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD, meta description, og:image fallback
